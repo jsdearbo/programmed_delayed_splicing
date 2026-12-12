@@ -95,7 +95,7 @@ directly from the repository root by each script.
 
 ## Data preprocessing
 
-The BigWig files consumed by Step 0 are derived from raw RNA-seq FASTQs through a two-step process. Scripts for both steps are in the `preprocessing/` directory. Raw FASTQs for the manuscript are deposited at GEO (accession to be added upon publication).
+The BigWig files consumed by Step 0 are derived from raw RNA-seq FASTQs through a two-step process. Scripts for both steps are in the `preprocessing/` directory. Raw FASTQs for the manuscript are deposited at GEO under accession [GSE326272](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326272).
 
 ### Step A: FASTQ → BAM (STAR alignment)
 
